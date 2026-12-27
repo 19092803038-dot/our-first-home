@@ -1,0 +1,12 @@
+# 构建产物
+outputs/
+work/test.exe
+
+# 系统与临时文件
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# 用户本地存档（不入库）
+*.save
